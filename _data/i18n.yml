@@ -1,0 +1,7 @@
+# UI strings used by layouts/includes, keyed by language.
+en:
+  posts_heading: Posts
+  home_label: Home
+it:
+  posts_heading: Post
+  home_label: Home

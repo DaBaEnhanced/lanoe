@@ -1,0 +1,33 @@
+{%- comment -%}
+Language selector. Links the current page to its counterpart in each other
+language by matching `ref` front matter. Falls back to that language's home
+page when no translation exists.
+{%- endcomment -%}
+{%- assign cur_lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign languages = site.languages | default: "en,it" -%}
+{%- if languages.first == nil -%}{%- assign languages = languages | split: "," -%}{%- endif -%}
+{%- assign translations = site.pages | concat: site.posts -%}
+<div class="lang-selector" role="navigation" aria-label="Language">
+  {%- for lang in languages -%}
+    {%- unless forloop.first %}<span class="lang-selector__sep" aria-hidden="true">/</span>{% endunless -%}
+    {%- if lang == cur_lang -%}
+      <span class="lang-selector__item is-active" aria-current="true">{{ lang | upcase }}</span>
+    {%- else -%}
+      {%- assign target_url = nil -%}
+      {%- if page.ref -%}
+        {%- for doc in translations -%}
+          {%- assign doc_lang = doc.lang | default: "en" -%}
+          {%- if doc.ref == page.ref and doc_lang == lang -%}
+            {%- assign target_url = doc.url -%}
+            {%- break -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+      {%- unless target_url -%}
+        {%- if lang == "en" -%}{%- assign target_url = "/" -%}
+        {%- else -%}{%- assign target_url = "/" | append: lang | append: "/" -%}{%- endif -%}
+      {%- endunless -%}
+      <a class="lang-selector__item" href="{{ target_url | relative_url }}">{{ lang | upcase }}</a>
+    {%- endif -%}
+  {%- endfor -%}
+</div>

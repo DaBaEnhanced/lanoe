@@ -1,0 +1,13 @@
+# Header navigation, per language.
+# `url` is passed through `relative_url`, so keep it site-absolute.
+en:
+  - title: About
+    url: /about/
+  - title: Books
+    url: /books
+
+it:
+  - title: Chi sono
+    url: /it/about/
+  - title: Libri
+    url: /it/books
