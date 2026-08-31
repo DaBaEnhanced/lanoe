@@ -8,35 +8,27 @@ layout: default
   {%- assign lang_posts = site.posts | where: "lang", page_lang -%}
   {%- if page.title -%}
   <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%} {{ content }} {%- if lang_posts.size > 0 -%}
-  <br />
-  <div
-    style="
-      border: 2px solid rgba(134, 174, 255, 0);
-      border-radius: 5px;
-      background-color: #ebfcff;
-    "
-  >
-    <h2 class="post-list-heading" style="text-align: center">
-      {{ page.list_title | default: strings.posts_heading | default: "Posts" }}
-    </h2>
-    <br />
-    <ul class="post-list">
+  {%- endif -%}
+
+  {{ content }}
+
+  {%- if lang_posts.size > 0 -%}
+  <section class="lanoe lanoe-updates">
+    <h2>{{ page.list_title | default: strings.posts_heading | default: "Posts" }}</h2>
+    <ul class="update-list">
+      {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
       {%- for post in lang_posts limit: site.home_post_limit -%}
-      <li style="margin-bottom: 10px">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y"
-        -%}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
-        <h3 style="margin: 0">
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
-        </h3>
-        {%- if site.show_excerpts -%} {{ post.excerpt }} {%- endif -%}
+      <li class="update-item">
+        <a class="update-item__head" href="{{ post.url | relative_url }}">
+          <span class="update-item__date">{{ post.date | date: date_format }}</span>
+          <span class="update-item__title">{{ post.title | escape }}</span>
+        </a>
+        {%- if site.show_excerpts and post.excerpt -%}
+        <div class="update-item__excerpt">{{ post.excerpt }}</div>
+        {%- endif -%}
       </li>
       {%- endfor -%}
     </ul>
-  </div>
-  <!--p class="feed-subscribe"><svg class="svg-icon orange"><use xlink:href="{{ '/assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><a href="{{ "/feed.xml" | relative_url }}">Subscribe</a></!--p-->
+  </section>
   {%- endif -%}
 </div>

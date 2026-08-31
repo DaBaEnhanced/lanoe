@@ -26,9 +26,22 @@ description: >- # this means to ignore newlines until "baseurl:"
   Illustrated books for children by La Noe
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-instagram_username: lanoe2124
-youtube_username: "@lanoe2124"
-snapchat_username: lanoe2124
+# Footer social links (rendered by _includes/social.html as an icon row).
+# Verify each URL / handle is correct.
+social_links:
+  - name: TikTok
+    url: "https://www.tiktok.com/@lanoe2124"
+  - name: Instagram
+    url: "https://www.instagram.com/lanoe2124"
+  - name: YouTube
+    url: "https://www.youtube.com/channel/UCRXtZNkaQi9m0araSR8sIWA"
+  - name: X
+    url: "https://x.com/NoemiGiova81758"
+  - name: Threads
+    url: "https://www.threads.net/@lanoe2124"
+  - name: Pinterest
+    url: "https://www.pinterest.com/noemi_giovannini"
+
 show_excerpts: true
 home_post_limit: 5
 

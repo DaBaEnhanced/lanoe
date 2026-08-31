@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{%- comment -%}
+Bare content layout for La Noe pages. Unlike minima's `page` layout it does
+NOT emit an <h1> from `page.title`, so the page markdown owns its own heading.
+`title` front matter is still used for <title>/SEO.
+{%- endcomment -%}
+<article class="lanoe-page">
+  {{ content }}
+</article>

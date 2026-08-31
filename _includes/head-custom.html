@@ -2,6 +2,444 @@
 <link rel="shortcut icon" href="{{ "/favicon.ico" | relative_url }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ "/assets/images/apple-touch-icon.png" | relative_url }}">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  /* ===== La Noe design system ================================================
+     Everything is scoped under .lanoe so it never touches the rest of the
+     theme. Page markdown opts in with <div class="lanoe ..." markdown="1">.
+     Variants: .lanoe-home (centered marketing) / .lanoe-article (long-form).
+     ========================================================================= */
+  .lanoe {
+    --ink: #34302c;
+    --muted: #6f665e;
+    --cream: #fbf5ec;
+    --paper: #ffffff;
+    --primary: #0a7d55;
+    --primary-dark: #08633f;
+    --coral: #ef6a4f;
+    --border: #ece3d5;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+  }
+
+  .lanoe h1,
+  .lanoe h2,
+  .lanoe h3,
+  .lanoe p,
+  .lanoe ul,
+  .lanoe ol {
+    max-width: 44rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .lanoe h1 {
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    line-height: 1.1;
+    text-align: center;
+    margin: 2.2rem auto 1rem;
+  }
+
+  .lanoe h2 {
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    text-align: center;
+    margin: 3rem auto 0.4rem;
+  }
+
+  .lanoe h2::after {
+    content: "";
+    display: block;
+    width: 54px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--coral);
+    margin: 0.7rem auto 0;
+  }
+
+  .lanoe h3 {
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin: 2rem auto 0.4rem;
+  }
+
+  .lanoe p {
+    font-size: 1.075rem;
+    line-height: 1.65;
+    color: var(--muted);
+    margin: 0 auto 1rem;
+  }
+
+  .lanoe a { color: var(--primary-dark); }
+
+  /* Bold one-liners on their own line become soft pull-quotes */
+  .lanoe p > strong:only-child {
+    display: block;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    color: var(--primary-dark);
+    max-width: 38rem;
+    margin: 1.6rem auto;
+  }
+
+  /* ---- Marketing (home) variant ---- */
+  .lanoe-home p { text-align: center; }
+  .lanoe-home p > strong:only-child { text-align: center; }
+
+  /* ---- Long-form (about) variant ---- */
+  .lanoe-article { padding-bottom: 1rem; }
+  .lanoe-article p { max-width: 40rem; }
+  .lanoe-article > p:first-of-type {
+    font-size: 1.2rem;
+    color: var(--ink);
+  }
+
+  /* ---- Framed illustration ---- */
+  .lanoe-figure {
+    max-width: 30rem;
+    margin: 2.6rem auto;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 0.6rem;
+    box-shadow: 0 18px 36px -18px rgba(52, 40, 30, 0.5);
+  }
+
+  .lanoe-figure img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .lanoe-figure figcaption {
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.45;
+    color: var(--muted);
+    text-align: center;
+    padding: 0.7rem 0.5rem 0.3rem;
+  }
+
+  .lanoe-figure--portrait { max-width: 23rem; }
+
+  /* ---- Hero video ---- */
+  .hero-media {
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px -18px rgba(52, 40, 30, 0.45);
+    margin-top: 0.5rem;
+    line-height: 0;
+    background: var(--cream);
+  }
+
+  .hero-media video,
+  .hero-media img {
+    width: 100%;
+    height: clamp(320px, 42vh, 640px);
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  /* ---- Emotion chips ---- */
+  .emotion-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 0.6rem;
+    max-width: 40rem;
+    margin: 1.4rem auto 0;
+  }
+
+  .emotion-chips span {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  /* ---- Buttons ---- */
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    margin: 1.6rem 0 0.4rem;
+  }
+
+  /* `a` in the selectors so button colours beat the generic `.lanoe a` rule */
+  .lanoe .lanoe-btn {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    border-radius: 999px;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+  }
+
+  .lanoe a.lanoe-btn--primary {
+    background: var(--primary-dark);
+    color: #ffffff;
+    box-shadow: 0 10px 22px -10px rgba(8, 99, 63, 0.7);
+  }
+
+  .lanoe a.lanoe-btn--primary:hover {
+    background: #05452c;
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+
+  .lanoe a.lanoe-btn--ghost {
+    background: #ffffff;
+    color: var(--primary-dark);
+    border: 2px solid var(--primary-dark);
+  }
+
+  .lanoe a.lanoe-btn--ghost:hover {
+    background: var(--cream);
+    color: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+
+  /* ---- Question list ---- */
+  .question-list {
+    list-style: none;
+    padding: 0;
+    max-width: 34rem;
+    margin: 1.2rem auto 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+
+  .question-list li {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--coral);
+    border-radius: 10px;
+    padding: 0.7rem 1rem;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  /* ---- Cover strip (home): plain linked covers ---- */
+  .cover-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 1rem;
+    margin: 1.4rem auto 0;
+  }
+
+  .cover-strip a {
+    display: block;
+    line-height: 0;
+  }
+
+  .cover-strip img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 12px 24px -14px rgba(52, 40, 30, 0.5);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+  }
+
+  .cover-strip a:hover img {
+    transform: translateY(-4px) rotate(-1deg);
+    box-shadow: 0 18px 30px -14px rgba(52, 40, 30, 0.55);
+  }
+
+  /* ---- Book grid (books page): one embossed card per book, with title,
+     optional blurb and its own link ---- */
+  .book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1.4rem;
+    max-width: 48rem;
+    margin: 1.6rem auto 0;
+  }
+
+  .book-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 0.85rem;
+    text-decoration: none;
+    color: var(--ink);
+    transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+  }
+
+  .book-card:hover,
+  .book-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: #d9ccb6;
+    box-shadow: 0 18px 34px -16px rgba(52, 40, 30, 0.45);
+  }
+
+  .book-card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px -12px rgba(52, 40, 30, 0.55);
+  }
+
+  .book-card__title {
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 1.02rem;
+    line-height: 1.25;
+    margin-top: 0.7rem;
+  }
+
+  .book-card__text {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+
+  /* ---- Updates / posts list (home) ---- */
+  .lanoe-updates {
+    max-width: 46rem;
+    margin: 3.5rem auto 1rem;
+  }
+
+  .lanoe-updates > h2 { margin-top: 0; }
+
+  .update-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.4rem auto 0;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .update-item {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+    transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+  }
+
+  .update-item:hover {
+    transform: translateY(-3px);
+    border-color: #d9ccb6;
+    box-shadow: 0 16px 30px -16px rgba(52, 40, 30, 0.42);
+  }
+
+  .update-item__head {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .update-item__date {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--coral);
+  }
+
+  .update-item__title {
+    display: block;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.25;
+    margin-top: 0.2rem;
+  }
+
+  .update-item__excerpt {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .update-item__excerpt p {
+    margin: 0;
+    max-width: none;
+    text-align: left;
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  /* ---- Blog post ---- */
+  .lanoe-post {
+    padding-bottom: 1rem;
+  }
+
+  .lanoe-post .post-meta {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--coral);
+    margin: 0 auto 2.2rem;
+  }
+
+  .lanoe-post .post-content {
+    max-width: 40rem;
+    margin: 0 auto;
+  }
+
+  /* ---- Soft card section ---- */
+  .soft-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 1.4rem 1.4rem 2rem;
+    margin: 3rem auto 0;
+    max-width: 46rem;
+  }
+
+  .soft-card h2 { margin-top: 0.6rem; }
+
+  /* ---- Closing line ---- */
+  .home-closing,
+  .lanoe-closing {
+    text-align: center;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin: 2.8rem auto 1rem;
+  }
+
+  .lanoe-note {
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-top: 1rem;
+  }
+
+  @media (max-width: 480px) {
+    .cover-strip { grid-template-columns: repeat(3, 1fr); }
+    .book-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+
 <style>
   .site-title {
     display: inline-flex;
@@ -48,6 +486,47 @@
       margin-left: 0;
       margin-right: 46px; /* clear the mobile menu icon */
     }
+  }
+
+  /* ---- Footer ---- */
+  .site-footer .contact-list { list-style: none; margin-left: 0; }
+  .site-footer .contact-list a {
+    color: #5b544c;
+    text-decoration: none;
+  }
+  .site-footer .contact-list a:hover { color: #0a7d55; }
+
+  .site-footer .social-media-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .site-footer .social-media-list li { margin: 0; }
+  .site-footer .social-media-list a {
+    display: inline-flex;
+    color: #5b544c;
+    transition: color 140ms ease, transform 140ms ease;
+  }
+  .site-footer .social-media-list a:hover {
+    color: #0a7d55;
+    transform: translateY(-2px);
+  }
+  .site-footer .social-media-list svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+    fill: currentColor;
+  }
+  .site-footer .social-media-list .username {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
   }
 </style>
 

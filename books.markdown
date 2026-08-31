@@ -1,119 +1,109 @@
 ---
-layout: page
-title: "Books"
+layout: lanoe
+title: "Little Hands, Big Feelings"
 permalink: /books
 lang: en
 ref: books
 ---
 
-This is a collection of the full-length books I have written. Some are published; others are still being finished or edited. They are written under the pseudonym D.B. Waldtier.
+<div class="lanoe lanoe-article" markdown="1">
 
-## The Consent Engines Series
+# Little Hands, Big Feelings
 
-Consent Engines is a hard-science saga set in a far-future diaspora that survives on standards, consent, and ships you can fix with a checklist. Humans are almost immortals, families live for centuries aboard magsails arks that travel at sub-light speeds between star systems; exchange marriages keep diversity alive; sentient companions serve as auditors and partners. Courts convene under auroras, mirror budgets stay stingy, and sodium clouds turn space into evidence.
+Welcome to **Little Hands, Big Feelings**, a collection of gentle picture books by **La Noe** about the very big things that happen in very small lives.
 
-Each book tackles a different front in the same struggle: keeping power honest across decades-long distances—through loop biology and law, magsails and magnetospheres, procedure and love. Expect quiet heroism, adversaries who argue in good faith (until they don’t), and victories won by welds, proofs, and patience.
+Waiting when you really, really want something.
+Feeling anger take over your whole body.
+Finding the courage to say “stop”.
+Making a mistake and trying again.
+Learning that even grown-ups sometimes need to recharge.
 
-I experimented a little with the language itself, so the books are filled with quirks and idioms from the far future.
+Each story focuses on one everyday challenge and turns it into something a young child can understand, remember and use.
 
-They are all finished and edited. I am slowly putting them on Amazon and here.
+Through warmth, humor and simple language, the books introduce little anchors for difficult moments: words to say, feelings to recognise, ways to calm down, ask for help, set a boundary or make things right.
 
-<style>
-  .consent-engines-books,
-  .arks-books,
-  .other-books {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: 1fr;
-  }
+And over time, those stories can become part of your family's own language.
 
-  .consent-engines-book,
-  .arks-book,
-  .other-book {
-    background: rgba(255, 255, 255, 0.55);
-    border: 1px solid #d8dee4;
-    border-radius: 8px;
-    min-width: 0;
-    padding: 0.75rem;
-    text-align: center;
-    transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
-  }
+**Start anywhere.**
 
-  .consent-engines-book:hover,
-  .arks-book:hover,
-  .other-book:hover {
-    border-color: #8c959f;
-    box-shadow: 0 6px 16px rgba(31, 35, 40, 0.12);
-    transform: translateY(-2px);
-  }
+Each book stands on its own, so you can choose the story that fits your child, your family, or simply the kind of day you're having.
 
-  .consent-engines-book a,
-  .arks-book a,
-  .other-book a {
-    color: inherit;
-    display: block;
-    text-decoration: none;
-  }
+<!-- Each book is one card. To add / edit a book, copy an <a class="book-card"> block:
+       href            -> where the card links (a book page, a shop link, a PDF...)
+       <img>           -> cover, from assets/images/covers/
+       __title         -> the book title
+       __text          -> optional one-line blurb (delete the line if unused) -->
+<div class="book-grid">
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0G6SNFLKD">
+  <img src="../assets/images/covers/not_a_bad_kid_cover_en.jpeg" alt="Not a Bad Kid" loading="lazy" />
+  <span class="book-card__title">I'm not a Bad Kid</span>
+  <span class="book-card__text">When big feelings lead to bad choices — and how to try again.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GGCG9X57">
+  <img src="../assets/images/covers/color_your_emotions_cover_en.jpeg" alt="Color Your Emotions" loading="lazy" />
+  <span class="book-card__title">Color Your Emotions</span>
+  <span class="book-card__text">A creative way to explore big feelings through color, imagination, and conversation.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GDQDX34V">
+  <img src="../assets/images/covers/even_mom_cover_en.jpeg" alt="Even Mom" loading="lazy" />
+  <span class="book-card__title">Even Mom Needs a Recharge</span>
+  <span class="book-card__text">When Mom's battery runs low, the whole family can help her recharge.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0G4VWQ4XB">
+  <img src="../assets/images/covers/i_can_choose_cover_en.jpeg" alt="I Can Choose" loading="lazy" />
+  <span class="book-card__title">I Can Choose</span>
+  <span class="book-card__text">Big feelings can show up, but what I do next is still my choice.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GPKQZXZC">
+  <img src="../assets/images/covers/mine_yours_ours_cover_en.jpeg" alt="Mine, Yours, Ours" loading="lazy" />
+  <span class="book-card__title">Mine, Yours... Ours!</span>
+  <span class="book-card__text">When “mine!” starts a dinosaur-sized fight, boundaries and gentle hands help make peace.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GC6CH4KQ">
+  <img src="../assets/images/covers/real_superheroes_cover_en.jpeg" alt="Real Superheroes" loading="lazy" />
+  <span class="book-card__title">The Real Superheroes: Mission STOP</span>
+  <span class="book-card__text">Real superpowers are saying STOP, respecting boundaries, and knowing when to ask for help.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0G6YL1WX8">
+  <img src="../assets/images/covers/the_stompyfeet_monster_cover_en3.jpeg" alt="The Stompy-Feet Monster" loading="lazy" />
+  <span class="book-card__title">The Stompyfeet Monster</span>
+  <span class="book-card__text">When every step sounds like thunder, a little monster discovers the magic of soft feet.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GC5WF7ZC">
+  <img src="../assets/images/covers/inside_me_cover_en.jpeg" alt="Inside Me" loading="lazy" />
+  <span class="book-card__title">There's a Color Inside Me</span>
+  <span class="book-card__text">Meet 12 colorful emotion friends and learn to recognize the feelings living inside us.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GLGNWW8J">
+  <img src="../assets/images/covers/the_magic_balloon_cover_en.jpeg" alt="The Magic Balloon" loading="lazy" />
+  <span class="book-card__title">The Magic Balloon of Waiting</span>
+  <span class="book-card__text">A magical breathing adventure that makes waiting easier to see, feel, and manage.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GLG72V86">
+  <img src="../assets/images/covers/you_are_our_home_cover_en.jpeg" alt="You Are Our Home" loading="lazy" />
+  <span class="book-card__title">You Are Our Home</span>
+  <span class="book-card__text">A tender story about the invisible thread that keeps families close, even from far away.</span>
+</a>
 
-  .consent-engines-book video,
-  .arks-book video,
-  .other-book video,
-  .featured-book video {
-    border-radius: 4px;
-    display: block;
-    max-width: 100%;
-  }
-
-  .other-book h3 {
-    margin: 0 0 0.5rem;
-  }
-
-  .other-book p {
-    margin: 0 0 1rem;
-  }
-
-  .featured-book {
-    margin: 1.5rem auto;
-    max-width: 400px;
-    text-align: center;
-  }
-
-  @media (min-width: 700px) {
-    .consent-engines-books,
-    .arks-books {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .other-books {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-</style>
-
-<div class="consent-engines-books">
-<div class="consent-engines-book">
-  <a href="https://assets.waldtier.com/pdf/Consent Engines 1_ Songs On Rocks TRUE FINAL.pdf">
-    <img src="../assets/images/covers/not_a_bad_kid_cover_en.jpeg" style="width: 100%; height: auto; object-fit: cover; object-position: center;"></img>
-    <p>Songs On Rocks - Consent Engines Book One</p>
-  </a>
-  <!--a href="https://www.amazon.com/dp/B0FZ53T8Z8"><p>Buy it on Amazon</p></a-->
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0HH3F1TW7">
+  <img src="../assets/images/covers/my voice is  shield.jpeg" alt="My Voice is a Shield" loading="lazy" />
+  <span class="book-card__title">My Voice is a Shield</span>
+  <span class="book-card__text">Finding the words to stand up for yourself, move away, and ask for help.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0GMD434BY">
+  <img src="../assets/images/covers/the_dad_who_mends_cover_en.jpeg" alt="The Dad Who Mends Hearts" loading="lazy" />
+  <span class="book-card__title">The Dad Who Mends Hearts</span>
+  <span class="book-card__text">Sometimes the best thing Dad can fix is a hurting heart, simply by staying close.</span>
+</a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0H4M58P7W">
+  <img src="../assets/images/covers/the_i_want_king_cover_en.jpeg" alt="The I-Want King" loading="lazy" />
+  <span class="book-card__title">The I-Want King</span>
+  <span class="book-card__text">When “I want it!” rules the kingdom, gentle boundaries help a little king find his way.</span>
+</a>
 </div>
-<div class="consent-engines-book">
-  <a href="https://assets.waldtier.com/pdf/Consent Engines 2_ Redshift Vows TRUE FINAL.pdf">
-    <img src="../assets/images/covers/color_your_emotions_cover_en.jpeg" style="width: 100%; height: auto; object-fit: cover; object-position: center;"></img>
-    <p>Redshift Vows - Consent Engines Book Two</p>
-  </a>
-</div>
-<div class="consent-engines-book">
-  <a href="https://assets.waldtier.com/pdf/Consent Engines 3_ The Mosaic Drift TRUE FINAL.pdf">
-    <img src="../assets/images/covers/even_mom_cover_en.jpeg" style="width: 100%; height: auto; object-fit: cover; object-position: center;"></img>
-    <p>The Mosaic Drift - Consent Engines Book Three</p>
-  </a>
-</div>
-<div class="consent-engines-book">
-  <a href="https://assets.waldtier.com/pdf/Consent Engines 4_ The Revocation War TRUE FINAL.pdf">
-    <img src="../assets/images/covers/mine_yours_ours_cover_en.jpeg" style="width: 100%; height: auto; object-fit: cover; object-position: center;"></img>
-    <p>The Revocation War - Consent Engines Book Four</p>
-  </a>
-</div>
+
+Big feelings are part of growing up.
+
+These books are here to help little hands learn what to do with them.
+
 </div>
