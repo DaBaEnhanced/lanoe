@@ -100,6 +100,11 @@ Ogni libro sta in piedi da solo, così puoi scegliere la storia più adatta a tu
   <span class="book-card__title">Il re del voglio voglio</span>
   <span class="book-card__text">Quando “Lo voglio!” comanda nel regno, confini gentili aiutano un piccolo re a ritrovare la strada.</span>
 </a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/it/dualbookshelf.marketplacelink/B0HLL627G3">
+  <img src="../assets/images/covers/ilnononècontrodite.jpg" alt="Il NO non è contro di te" loading="lazy" />
+  <span class="book-card__title">Il NO non è contro di te</span>
+  <span class="book-card__text">Con dolcezza, mamma e Tommy scoprono insieme una cosa importantissima: un NO può fermare quello che stiamo facendo, ma non cambia chi siamo.</span>
+</a>
 </div>
 
 Le grandi emozioni fanno parte del crescere.

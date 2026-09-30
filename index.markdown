@@ -66,6 +66,7 @@ Stories about emotions, confidence, boundaries, frustration and all the wonderfu
 <a href="/books"><img src="../assets/images/covers/my voice is  shield.jpeg" alt="My Voice Is A Shield" loading="lazy" /></a>
 <a href="/books"><img src="../assets/images/covers/the_dad_who_mends_cover_en.jpeg" alt="The Dad Who Mends Hearts" loading="lazy" /></a>
 <a href="/books"><img src="../assets/images/covers/you_are_our_home_cover_en.jpeg" alt="You Are Our Home" loading="lazy" /></a>
+<a href="/books"><img src="../assets/images/covers/noisntaboutyou.jpg" alt="Il NO non è contro di te" loading="lazy" /></a>
 </div>
 
 <div class="cta-row">

@@ -100,6 +100,11 @@ Each book stands on its own, so you can choose the story that fits your child, y
   <span class="book-card__title">The I-Want King</span>
   <span class="book-card__text">When “I want it!” rules the kingdom, gentle boundaries help a little king find his way.</span>
 </a>
+<a class="book-card" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0HLL5SWJ5">
+  <img src="../assets/images/covers/noisntaboutyou.jpg" alt="No Isn&apos;t About You" loading="lazy" />
+  <span class="book-card__title">No Isn&apos;t About You</span>
+  <span class="book-card__text">Tommy discovers something every child needs to know: a NO can stop what you are doing without changing who you are.</span>
+</a>
 </div>
 
 Big feelings are part of growing up.
