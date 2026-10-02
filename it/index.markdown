@@ -63,11 +63,11 @@ Storie su emozioni, fiducia in sé, confini, frustrazione e tutte le parti merav
 <a href="/it/books"><img src="/assets/images/covers/i_veri_supereroi_cover_it.jpeg" alt="I veri supereroi" loading="lazy" /></a>
 <a href="/it/books"><img src="/assets/images/covers/il_mostro_battipiedi_cover_ita.jpeg" alt="Il mostro battipiedi" loading="lazy" /></a>
 <a href="/it/books"><img src="/assets/images/covers/dentro_di_me_cover_it.jpeg" alt="Dentro di me" loading="lazy" /></a>
-<a href="/books"><img src="../assets/images/covers/il_re_voglio_voglio_cover_ita.jpeg" alt="Il Re Voglio Voglio" loading="lazy" /></a>
-<a href="/books"><img src="../assets/images/covers/la mia voce  uno scudo.jpeg" alt="La Mia Voce è uno Scudod" loading="lazy" /></a>
-<a href="/books"><img src="../assets/images/covers/papa_aggiusta_cuori_cvover_it.jpeg" alt="Il Papà Aggiusta-Cuori" loading="lazy" /></a>
-<a href="/books"><img src="../assets/images/covers/la_nostra_casa_cover_it.jpeg" alt="La Nostra Casa Sei Tu" loading="lazy" /></a>
-<a href="/books"><img src="../assets/images/covers/ilnononècontrodite.jpg" alt="No Isn&apos;t About You" loading="lazy" /></a>
+<a href="/it/books"><img src="../assets/images/covers/il_re_voglio_voglio_cover_ita.jpeg" alt="Il Re Voglio Voglio" loading="lazy" /></a>
+<a href="/it/books"><img src="../assets/images/covers/la mia voce  uno scudo.jpeg" alt="La Mia Voce è uno Scudod" loading="lazy" /></a>
+<a href="/it/books"><img src="../assets/images/covers/papa_aggiusta_cuori_cvover_it.jpeg" alt="Il Papà Aggiusta-Cuori" loading="lazy" /></a>
+<a href="/it/books"><img src="../assets/images/covers/la_nostra_casa_cover_it.jpeg" alt="La Nostra Casa Sei Tu" loading="lazy" /></a>
+<a href="/it/books"><img src="../assets/images/covers/ilnononècontrodite.jpg" alt="No Isn&apos;t About You" loading="lazy" /></a>
 </div>
 
 <div class="cta-row">

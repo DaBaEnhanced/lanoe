@@ -34,5 +34,6 @@ Attraverso una storia semplice e vicina alla vita quotidiana, IL NO NON È CONTR
 
 Una storia illustrata pensata per bambini dai 3 ai 6 anni e per gli adulti che vogliono accompagnarli nelle grandi emozioni con fermezza, rispetto e connessione.
 
+Compralo su <a href="https://kdp.amazon.com/amazon-dp-action/it/dualbookshelf.marketplacelink/B0HLL627G3">Amazon</a>
 Bye!
 
