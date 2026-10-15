@@ -6,8 +6,8 @@ layout: default
   {%- assign page_lang = page.lang | default: site.lang | default: "en" -%}
   {%- assign strings = site.data.i18n[page_lang] -%}
   {%- assign lang_posts = site.posts | where: "lang", page_lang -%}
-  {%- if page.title -%}
-  <h1 class="page-heading">{{ page.title }}</h1>
+  {%- if page.heading -%}
+  <h1 class="page-heading">{{ page.heading }}</h1>
   {%- endif -%}
 
   {{ content }}
@@ -16,11 +16,10 @@ layout: default
   <section class="lanoe lanoe-updates">
     <h2>{{ page.list_title | default: strings.posts_heading | default: "Posts" }}</h2>
     <ul class="update-list">
-      {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
       {%- for post in lang_posts limit: site.home_post_limit -%}
       <li class="update-item">
         <a class="update-item__head" href="{{ post.url | relative_url }}">
-          <span class="update-item__date">{{ post.date | date: date_format }}</span>
+          <time class="update-item__date" datetime="{{ post.date | date_to_xmlschema }}">{% include localized-date.html date=post.date lang=page_lang %}</time>
           <span class="update-item__title">{{ post.title | escape }}</span>
         </a>
         {%- if site.show_excerpts and post.excerpt -%}

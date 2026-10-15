@@ -1,4 +1,9 @@
 ---
+image:
+  path: "/assets/images/covers/noisntaboutyou.jpg"
+  width: 683
+  height: 1024
+  alt: "No Isn't About You"
 layout: post
 title: "Hi, I've published a new book!"
 date: 2026-09-30 23:53:47 +0200
@@ -25,7 +30,7 @@ Is Mom tired… of him?
 
 In this warm and reassuring picture book, Tommy discovers something every child needs to know: a NO can stop what you are doing without changing who you are. And even when you are angry, disappointed, or frustrated, love does not go anywhere.
 
-WHEN I SAY NO, I STILL LOVE YOU gently helps young children learn how to:
+No Isn't About You gently helps young children learn how to:
 
 - separate a boundary from rejection
 - name and express big feelings safely

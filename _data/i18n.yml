@@ -1,7 +1,10 @@
 # UI strings used by layouts/includes, keyed by language.
 en:
+  footer_description: Illustrated books for children by La Noe
   posts_heading: Posts
   home_label: Home
 it:
+  footer_description: Libri illustrati per bambini di La Noe
+  months: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]
   posts_heading: Post
   home_label: Home

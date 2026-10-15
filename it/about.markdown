@@ -1,4 +1,10 @@
 ---
+description: "Scopri La Noe, mamma e autrice indipendente di libri illustrati che trasformano le sfide della vita in famiglia in storie per bambini."
+image:
+  path: /assets/images/banner.jpg
+  width: 2172
+  height: 724
+  alt: "La Noe, libri illustrati per bambini"
 layout: lanoe
 title: Chi è La Noe
 permalink: /it/about/
@@ -90,7 +96,7 @@ Una storia letta stasera prima di dormire potrebbe tornare in mente a un bambino
 
 ## Gentle parenting, reso pratico
 
-Amo le idee dietro il gentle parenting e l'educazione rispettosa, ma mi interessa soprattutto ciò che succede dopo la teoria.
+La Noe si ispira al gentle parenting e all'educazione rispettosa, con un interesse particolare per ciò che succede dopo la teoria.
 
 Cosa dici, in concreto?
 
@@ -100,11 +106,9 @@ Cosa può fare quando la situazione si fa difficile?
 
 Accanto ai libri, La Noe condivide attività semplici, idee e strumenti pratici pensati per la vita di famiglia vera.
 
-Nessuna aspettativa di perfezione.
+Un altro strumento nella cassetta degli attrezzi del genitore.
 
-Solo un altro strumento nella cassetta degli attrezzi del genitore.
-
-## Perché "La Noe"?
+## In cosa crede La Noe
 
 La Noe è un piccolo progetto indipendente di libri per bambini costruito intorno alla curiosità, alla gentilezza e alla convinzione che i bambini meritino di essere presi sul serio, anche quando i loro problemi sembrano piccoli agli adulti.
 

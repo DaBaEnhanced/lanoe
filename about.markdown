@@ -1,4 +1,10 @@
 ---
+description: "Meet La Noe, a mother and independent picture-book author turning everyday family challenges into stories for young children."
+image:
+  path: /assets/images/banner.jpg
+  width: 2172
+  height: 724
+  alt: "La Noe illustrated books for children"
 layout: lanoe
 title: About La Noe
 permalink: /about/
@@ -90,7 +96,7 @@ That little connection is what these books are made for.
 
 ## Gentle parenting, made practical
 
-I love the ideas behind gentle and respectful parenting, but I'm especially interested in what happens after the theory.
+La Noe draws on gentle and respectful parenting, with a particular interest in what happens after the theory.
 
 What do you actually say?
 
@@ -100,11 +106,9 @@ What can they do when the situation gets difficult?
 
 Alongside the books, La Noe shares simple activities, ideas and practical tools designed for real family life.
 
-No expectation of perfection.
+Another tool in the parenting toolbox.
 
-Just another tool in the parenting toolbox.
-
-## Why "La Noe"?
+## What La Noe stands for
 
 La Noe is a small independent children's book project built around curiosity, kindness and the belief that children deserve to be taken seriously, even when their problems look small to adults.
 

@@ -1,0 +1,8 @@
+{%- assign date_lang = include.lang | default: page.lang | default: site.lang -%}
+{%- if date_lang == "it" -%}
+  {%- assign month_index = include.date | date: "%m" | plus: 0 | minus: 1 -%}
+  {{- include.date | date: "%-d" }} {{ site.data.i18n.it.months[month_index] }} {{ include.date | date: "%Y" -}}
+{%- else -%}
+  {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+  {{- include.date | date: date_format -}}
+{%- endif -%}

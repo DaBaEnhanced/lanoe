@@ -1,6 +1,11 @@
 ---
+image:
+  path: "/assets/images/covers/ilnononècontrodite.jpg"
+  width: 683
+  height: 1024
+  alt: "Il NO non è contro di te"
 layout: post
-title: "Ciao, Ho pubblicato un nuovo libro!"
+title: "Ciao, ho pubblicato un nuovo libro!"
 date: 2026-09-30 23:53:47 +0200
 categories: jekyll update
 excerpt: "Il NO non è contro di te: Una storia per imparare che un limite può far arrabbiare senza togliere l’amore"
@@ -35,5 +40,5 @@ Attraverso una storia semplice e vicina alla vita quotidiana, IL NO NON È CONTR
 Una storia illustrata pensata per bambini dai 3 ai 6 anni e per gli adulti che vogliono accompagnarli nelle grandi emozioni con fermezza, rispetto e connessione.
 
 Compralo su <a href="https://kdp.amazon.com/amazon-dp-action/it/dualbookshelf.marketplacelink/B0HLL627G3">Amazon</a>
-Bye!
+A presto!
 

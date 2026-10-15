@@ -1,4 +1,9 @@
 ---
+image:
+  path: "/assets/images/banner.jpg"
+  width: 2172
+  height: 724
+  alt: "La Noe, libri illustrati per bambini"
 layout: post
 title: "Ciao, qui La Noe"
 date: 2026-08-20 23:53:47 +0200

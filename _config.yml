@@ -35,6 +35,7 @@ social_links:
     url: "https://www.instagram.com/lanoe2124"
   - name: YouTube
     url: "https://www.youtube.com/channel/UCRXtZNkaQi9m0araSR8sIWA"
+    url_en: "https://www.youtube.com/@lanoe-gentleparenting"
   - name: X
     url: "https://x.com/NoemiGiova81758"
   - name: Threads
@@ -97,3 +98,9 @@ defaults:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Local work files must not be copied to the public site.
+exclude:
+  - tmp/
+  - .bak/
+  - pwd.txt.txt

@@ -1,4 +1,12 @@
 ---
+title: "Libri illustrati per bambini e grandi emozioni"
+seo_title: "La Noe | Libri illustrati per bambini e grandi emozioni"
+description: "Libri illustrati di La Noe per bambini dai 3 ai 7 anni: storie su emozioni, confini e piccoli grandi momenti della vita in famiglia."
+image:
+  path: /assets/images/banner.jpg
+  width: 2172
+  height: 724
+  alt: "La Noe, libri illustrati per bambini"
 layout: home
 lang: it
 ref: home
@@ -55,19 +63,20 @@ Le storie offrono ai bambini un posto sicuro per esplorare quelle domande prima 
 Storie su emozioni, fiducia in sé, confini, frustrazione e tutte le parti meravigliosamente caotiche del crescere.
 
 <div class="cover-strip">
-<a href="/it/books"><img src="/assets/images/covers/non_sono_un_monello_cover_it.jpeg" alt="Non sono un monello" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/colora_le_emozioni_cover.jpeg" alt="Colora le emozioni" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/anche_la_mamma_cover_it.jpeg" alt="Anche la mamma" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/posso_scegliere_io_cover_it.jpeg" alt="Posso scegliere io" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/mio_tuo_nosto_cover_it.jpeg" alt="Mio, tuo, nostro" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/i_veri_supereroi_cover_it.jpeg" alt="I veri supereroi" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/il_mostro_battipiedi_cover_ita.jpeg" alt="Il mostro battipiedi" loading="lazy" /></a>
-<a href="/it/books"><img src="/assets/images/covers/dentro_di_me_cover_it.jpeg" alt="Dentro di me" loading="lazy" /></a>
-<a href="/it/books"><img src="../assets/images/covers/il_re_voglio_voglio_cover_ita.jpeg" alt="Il Re Voglio Voglio" loading="lazy" /></a>
-<a href="/it/books"><img src="../assets/images/covers/la mia voce  uno scudo.jpeg" alt="La Mia Voce è uno Scudod" loading="lazy" /></a>
-<a href="/it/books"><img src="../assets/images/covers/papa_aggiusta_cuori_cvover_it.jpeg" alt="Il Papà Aggiusta-Cuori" loading="lazy" /></a>
-<a href="/it/books"><img src="../assets/images/covers/la_nostra_casa_cover_it.jpeg" alt="La Nostra Casa Sei Tu" loading="lazy" /></a>
-<a href="/it/books"><img src="../assets/images/covers/ilnononècontrodite.jpg" alt="No Isn&apos;t About You" loading="lazy" /></a>
+<a href="/it/books#magic-balloon"><img src="/assets/images/covers/ilpalloncino_magico_cover_it.jpeg" alt="Il palloncino magico dell&#x27;attesa" loading="lazy" /></a>
+<a href="/it/books#not-a-bad-kid"><img src="/assets/images/covers/non_sono_un_monello_cover_it.jpeg" alt="Non Sono un Monello" loading="lazy" /></a>
+<a href="/it/books#color-your-emotions"><img src="/assets/images/covers/colora_le_emozioni_cover.jpeg" alt="Colora le tue emozioni" loading="lazy" /></a>
+<a href="/it/books#even-mom"><img src="/assets/images/covers/anche_la_mamma_cover_it.jpeg" alt="Anche la mamma si scarica" loading="lazy" /></a>
+<a href="/it/books#i-can-choose"><img src="/assets/images/covers/posso_scegliere_io_cover_it.jpeg" alt="Posso scegliere io?" loading="lazy" /></a>
+<a href="/it/books#mine-yours-ours"><img src="/assets/images/covers/mio_tuo_nosto_cover_it.jpeg" alt="Mio, tuo... nostro" loading="lazy" /></a>
+<a href="/it/books#real-superheroes"><img src="/assets/images/covers/i_veri_supereroi_cover_it.jpeg" alt="I veri supereroi: missione STOP" loading="lazy" /></a>
+<a href="/it/books#stompyfeet-monster"><img src="/assets/images/covers/il_mostro_battipiedi_cover_ita.jpeg" alt="Il mostro battipiedi" loading="lazy" /></a>
+<a href="/it/books#inside-me"><img src="/assets/images/covers/dentro_di_me_cover_it.jpeg" alt="Dentro di me c&#x27;è un colore" loading="lazy" /></a>
+<a href="/it/books#i-want-king"><img src="/assets/images/covers/il_re_voglio_voglio_cover_ita.jpeg" alt="Il re del voglio voglio" loading="lazy" /></a>
+<a href="/it/books#my-voice-is-a-shield"><img src="/assets/images/covers/la mia voce  uno scudo.jpeg" alt="La mia voce è uno scudo" loading="lazy" /></a>
+<a href="/it/books#dad-mends-hearts"><img src="/assets/images/covers/papa_aggiusta_cuori_cvover_it.jpeg" alt="Il papà aggiusta cuori" loading="lazy" /></a>
+<a href="/it/books#our-home"><img src="/assets/images/covers/la_nostra_casa_cover_it.jpeg" alt="La nostra casa sei tu" loading="lazy" /></a>
+<a href="/it/books#no-isnt-about-you"><img src="/assets/images/covers/ilnononècontrodite.jpg" alt="Il NO non è contro di te" loading="lazy" /></a>
 </div>
 
 <div class="cta-row">
