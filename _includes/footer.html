@@ -18,7 +18,7 @@
           <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
           {%- endfor -%}
           {%- if site.email -%}
-          <li><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li>{{ site.data.i18n[cur_lang].contact_label | default: "Contact" }}: <a class="u-email" href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a></li>
           {%- endif -%}
         </ul>
       </div>
