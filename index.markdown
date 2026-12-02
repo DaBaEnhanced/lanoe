@@ -74,6 +74,7 @@ Stories about emotions, confidence, boundaries, frustration and all the wonderfu
 <a href="/books#dad-mends-hearts"><img src="/assets/images/covers/the_dad_who_mends_cover_en.jpeg" alt="The Dad Who Mends Hearts" loading="lazy" /></a>
 <a href="/books#our-home"><img src="/assets/images/covers/you_are_our_home_cover_en.jpeg" alt="You Are Our Home" loading="lazy" /></a>
 <a href="/books#no-isnt-about-you"><img src="/assets/images/covers/noisntaboutyou.jpg" alt="No Isn&#x27;t About You" loading="lazy" /></a>
+<a href="/books#tommys-doors"><img src="/assets/images/covers/tommys_doors_cover_en.jpg" alt="Tommy&#x27;s Doors" loading="lazy" /></a>
 </div>
 
 <div class="cta-row">

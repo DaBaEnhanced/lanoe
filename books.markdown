@@ -44,6 +44,7 @@ Each book stands on its own, so you can choose the story that fits your child, y
 <a href="#magic-balloon">Waiting</a>
 <a href="#no-isnt-about-you">Boundaries</a>
 <a href="#mine-yours-ours">Sharing</a>
+<a href="#tommys-doors">Growing up</a>
 <a href="#our-home">Family</a>
 </nav>
 
@@ -145,6 +146,13 @@ Each book stands on its own, so you can choose the story that fits your child, y
   <span class="book-card__title">No Isn&apos;t About You</span>
   <span class="book-card__text">Tommy discovers something every child needs to know: a NO can stop what you are doing without changing who you are.</span>
   <span class="book-card__edition">English edition · Ages 3–6</span>
+  <span class="book-card__cta">View on Amazon</span>
+</a>
+<a class="book-card" id="tommys-doors" href="https://kdp.amazon.com/amazon-dp-action/us/dualbookshelf.marketplacelink/B0HGCRQM85">
+  <img src="/assets/images/covers/tommys_doors_cover_en.jpg" alt="" loading="lazy" />
+  <span class="book-card__title">Tommy&apos;s Doors</span>
+  <span class="book-card__text">As Tommy grows, his inner doors start to close, and Mom learns to knock gently instead of forcing them open.</span>
+  <span class="book-card__edition">English edition</span>
   <span class="book-card__cta">View on Amazon</span>
 </a>
 </div>

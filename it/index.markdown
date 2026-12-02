@@ -77,6 +77,7 @@ Storie su emozioni, fiducia in sé, confini, frustrazione e tutte le parti merav
 <a href="/it/books#dad-mends-hearts"><img src="/assets/images/covers/papa_aggiusta_cuori_cvover_it.jpeg" alt="Il papà aggiusta cuori" loading="lazy" /></a>
 <a href="/it/books#our-home"><img src="/assets/images/covers/la_nostra_casa_cover_it.jpeg" alt="La nostra casa sei tu" loading="lazy" /></a>
 <a href="/it/books#no-isnt-about-you"><img src="/assets/images/covers/ilnononècontrodite.jpg" alt="Il NO non è contro di te" loading="lazy" /></a>
+<a href="/it/books#tommys-doors"><img src="/assets/images/covers/le_porte_di_tommy_cover_it.jpg" alt="Le porte di Tommy" loading="lazy" /></a>
 </div>
 
 <div class="cta-row">

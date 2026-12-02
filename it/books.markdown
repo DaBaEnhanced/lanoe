@@ -44,6 +44,7 @@ Ogni libro sta in piedi da solo, così puoi scegliere la storia più adatta a tu
 <a href="#magic-balloon">Attesa</a>
 <a href="#no-isnt-about-you">Confini</a>
 <a href="#mine-yours-ours">Condivisione</a>
+<a href="#tommys-doors">Crescere</a>
 <a href="#our-home">Famiglia</a>
 </nav>
 
@@ -145,6 +146,13 @@ Ogni libro sta in piedi da solo, così puoi scegliere la storia più adatta a tu
   <span class="book-card__title">Il NO non è contro di te</span>
   <span class="book-card__text">Con dolcezza, mamma e Tommy scoprono insieme una cosa importantissima: un NO può fermare quello che stiamo facendo, ma non cambia chi siamo.</span>
   <span class="book-card__edition">Edizione italiana · 3–6 anni</span>
+  <span class="book-card__cta">Vedi su Amazon</span>
+</a>
+<a class="book-card" id="tommys-doors" href="https://kdp.amazon.com/amazon-dp-action/it/dualbookshelf.marketplacelink/B0H3H5F8HV">
+  <img src="/assets/images/covers/le_porte_di_tommy_cover_it.jpg" alt="" loading="lazy" />
+  <span class="book-card__title">Le porte di Tommy</span>
+  <span class="book-card__text">Tommy cresce e le porte dentro di lui iniziano a chiudersi: la mamma impara a bussare piano, invece di forzarle.</span>
+  <span class="book-card__edition">Edizione italiana</span>
   <span class="book-card__cta">Vedi su Amazon</span>
 </a>
 </div>
